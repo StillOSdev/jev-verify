@@ -253,3 +253,28 @@ Neither corpus is redistributed. `test/discover-kat.sh` rebuilds both from `data
 ## License
 
 MIT.
+
+<!-- stillos-capture:start -->
+
+---
+
+## Your own dossier
+
+Still OS Digital Holdings LLC measures the MCP and x402 operator surface.
+If you run a server, API or agent endpoint, it probably already has a
+public, dated dossier:
+
+    https://stillosdigitalholdings.com/ratings/n/<your-host>
+
+Free with no account: your grade, your percentile in a measured
+population, and copyable badge markdown.
+
+Check any host: [https://stillosdigitalholdings.com/exposure](https://stillosdigitalholdings.com/exposure?src=gh-jev-verify)
+
+Something wrong in your dossier? Correct it, free, no account:
+
+[https://stillosdigitalholdings.com/surface/correct](https://stillosdigitalholdings.com/surface/correct?src=gh-jev-verify)
+
+What we sell, priced: [https://stillosdigitalholdings.com/f](https://stillosdigitalholdings.com/f?src=gh-jev-verify)
+
+<!-- stillos-capture:end -->
