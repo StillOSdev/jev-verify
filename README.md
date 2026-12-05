@@ -1,3 +1,5 @@
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/StillOSdev/jev-verify/badge)](https://securityscorecards.dev/viewer/?uri=github.com/StillOSdev/jev-verify)
+
 # jev-verify
 
 [![self-check](https://github.com/StillOSdev/jev-verify/actions/workflows/self-check.yml/badge.svg)](https://github.com/StillOSdev/jev-verify/actions/workflows/self-check.yml)
