@@ -1,5 +1,7 @@
 # jev-verify
 
+[![self-check](https://github.com/StillOSdev/jev-verify/actions/workflows/self-check.yml/badge.svg)](https://github.com/StillOSdev/jev-verify/actions/workflows/self-check.yml)
+
 **Check whether a published Jev output was actually produced by Jev.**
 
 Jev's `confidence` is a deterministic function of the probabilities it already returned. That
